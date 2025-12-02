@@ -1,0 +1,22 @@
+# Bowl Review - Git Ignore
+
+# Configuration
+config.php
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
